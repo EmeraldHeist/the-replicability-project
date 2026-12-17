@@ -5,7 +5,7 @@
 | **Paper** | To be confirmed (publication linked to GEO GSE131984) |
 | **Publication record check** | Pending until the paper is identified |
 | **Field** | Bioinformatics |
-| **Status** | Accession and paper to be confirmed |
+| **Status** | Data downloaded and checksummed (117 MB, Oct 2026). Paper and per-sample labels still to confirm; no analysis yet |
 
 > This is a plan. No results have been obtained or claimed.
 

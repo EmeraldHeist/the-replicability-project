@@ -5,7 +5,7 @@
 | **Paper** | No paper tied to the 10x dataset has been identified. Candidate Tier 3 source: Wu et al., A single-cell and spatially resolved atlas of human breast cancers. Nature Genetics, 2021 |
 | **Publication record check** | Crossref checked 2026-10-10: no update, correction or retraction record for Wu et al. PubMed and Retraction Watch checks pending |
 | **Field** | Bioinformatics |
-| **Status** | Planned |
+| **Status** | Blocked: the 10x download page refuses automated access, so nothing downloaded |
 
 > This is a plan. No results have been obtained or claimed.
 

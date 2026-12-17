@@ -5,7 +5,7 @@
 | **Paper** | Signal mining of adverse events of proteasome inhibitors in multiple myeloma based on FAERS. Frontiers in Pharmacology, 2024. DOI 10.3389/fphar.2024.1396378 |
 | **Publication record check** | Crossref checked 2026-10-10: no update, correction or retraction record. PubMed and Retraction Watch checks pending |
 | **Field** | Pharmacovigilance / data engineering |
-| **Status** | Planned |
+| **Status** | Data downloaded, 57 of 57 quarterly files verified (2.7 GB). Deduplication rule and claims still to set; no analysis yet |
 
 > This is a plan. No results have been obtained or claimed.
 

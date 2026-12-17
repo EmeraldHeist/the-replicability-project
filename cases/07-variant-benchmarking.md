@@ -5,7 +5,7 @@
 | **Paper** | Wagner et al., Benchmarking challenging small variants with linked and long reads. Cell Genomics, 2022. DOI 10.1016/j.xgen.2022.100128 |
 | **Publication record check** | Crossref checked 2026-10-10: no update, correction or retraction record. PubMed and Retraction Watch checks pending |
 | **Field** | Bioinformatics / genomics |
-| **Status** | Planned |
+| **Status** | Benchmark, reference and stratification files downloaded (2.3 GB). The paper's call-set file and the comparison tools are still missing |
 
 > This is a plan. No results have been obtained or claimed.
 

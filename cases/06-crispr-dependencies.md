@@ -5,7 +5,7 @@
 | **Paper** | Meyers et al., Computational correction of copy number effect improves specificity of CRISPR-Cas9 essentiality screens in cancer cells. Nature Genetics, 2017 |
 | **Publication record check** | Crossref checked 2026-10-10: no update, correction or retraction record. PubMed and Retraction Watch checks pending |
 | **Field** | Computational biology |
-| **Status** | Planned |
+| **Status** | Core subset of DepMap 22Q2 downloaded and verified (0.75 GB). Claims not chosen yet; no analysis yet |
 
 > This is a plan. No results have been obtained or claimed.
 

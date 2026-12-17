@@ -5,7 +5,7 @@
 | **Paper** | Pereira et al., The somatic mutation profiles of 2,433 breast cancers refine their genomic and transcriptomic landscapes. Nature Communications, 2016 (METABRIC) |
 | **Publication record check** | Crossref checked 2026-10-10: an erratum correcting a spelling error in the title; no retraction. The original METABRIC paper (Curtis et al., Nature, 2012) still needs checking. PubMed and Retraction Watch checks pending |
 | **Field** | Computational biology / statistics |
-| **Status** | Planned |
+| **Status** | METABRIC and open TCGA-BRCA clinical data downloaded (0.5 GB). Endpoint and claims not chosen yet; no analysis yet |
 
 > This is a plan. No results have been obtained or claimed.
 

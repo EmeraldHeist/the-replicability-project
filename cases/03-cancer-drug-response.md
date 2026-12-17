@@ -5,7 +5,7 @@
 | **Paper** | Corsello et al., Discovering the anticancer potential of non-oncology drugs by systematic viability profiling. Nature Cancer, 2020 |
 | **Publication record check** | Crossref checked 2026-10-10: no update, correction or retraction record. PubMed and Retraction Watch checks pending |
 | **Field** | Cheminformatics / computational biology |
-| **Status** | Planned |
+| **Status** | Data downloaded and verified (2.3 GB). Claims not chosen yet; no analysis yet |
 
 > This is a plan. No results have been obtained or claimed.
 

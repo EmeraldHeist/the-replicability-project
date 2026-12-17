@@ -5,7 +5,7 @@
 | **Paper** | To be confirmed (publication linked to GEO GSE245268) |
 | **Publication record check** | Pending until the paper is identified |
 | **Field** | Bioinformatics |
-| **Status** | Accession and paper to be confirmed |
+| **Status** | Processed matrices downloaded (52 MB). Raw reads (about 1.2 TB) not downloaded: a subset must be chosen first; no analysis yet |
 
 > This is a plan. No results have been obtained or claimed.
 

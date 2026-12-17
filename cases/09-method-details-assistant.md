@@ -4,7 +4,7 @@
 |---|---|
 | **Paper** | Not a paper reproduction |
 | **Field** | Bioinformatics, ML |
-| **Status** | Starts after at least three cases 1 to 8 are finished |
+| **Status** | Not started: needs at least three finished cases from 1 to 8, and none is finished |
 
 > This is a plan. No results have been obtained or claimed.
 
