@@ -110,15 +110,15 @@ Cases 1 to 9 are currently **planned**. Case 10 has had an exploratory first pas
 
 | # | Case | Paper studied | Status |
 |---|---|---|---|
-| 1 | [Single-cell drug response](cases/01-single-cell-drug-response.md) | Paper for GEO GSE131984 | Accession and paper to be confirmed |
-| 2 | [FAERS drug-safety signals](cases/02-faers-drug-safety.md) | Signal mining of adverse events of proteasome inhibitors in multiple myeloma based on FAERS (Front. Pharmacol., 2024) | Planned |
-| 3 | [Cancer drug response](cases/03-cancer-drug-response.md) | Corsello et al., Nature Cancer, 2020 | Planned |
-| 4 | [RNA-seq workflow](cases/04-rnaseq-workflow.md) | Paper for GEO GSE245268 | Accession and paper to be confirmed |
-| 5 | [Spatial transcriptomics](cases/05-spatial-transcriptomics.md) | 10x Visium breast cancer dataset; Wu et al., Nature Genetics, 2021 as a Tier 3 source | Planned |
-| 6 | [CRISPR dependencies](cases/06-crispr-dependencies.md) | Meyers et al., Nature Genetics, 2017 | Planned |
-| 7 | [Variant benchmarking](cases/07-variant-benchmarking.md) | Wagner et al., Cell Genomics, 2022 | Planned |
-| 8 | [Breast cancer survival](cases/08-breast-cancer-survival.md) | Pereira et al., Nature Communications, 2016 (METABRIC) | Planned |
-| 9 | [Method-details assistant](cases/09-method-details-assistant.md) | Not a paper reproduction; evaluated on the logs from cases 1 to 8 | Starts after three finished cases |
+| 1 | [Single-cell drug response](cases/01-single-cell-drug-response.md) | Paper for GEO GSE131984 | Data downloaded and checksummed (117 MB, Oct 2026). Paper and per-sample labels still to confirm; no analysis yet |
+| 2 | [FAERS drug-safety signals](cases/02-faers-drug-safety.md) | Signal mining of adverse events of proteasome inhibitors in multiple myeloma based on FAERS (Front. Pharmacol., 2024) | Data downloaded, 57 of 57 quarterly files verified (2.7 GB). Deduplication rule and claims still to set; no analysis yet |
+| 3 | [Cancer drug response](cases/03-cancer-drug-response.md) | Corsello et al., Nature Cancer, 2020 | Data downloaded and verified (2.3 GB). Claims not chosen yet; no analysis yet |
+| 4 | [RNA-seq workflow](cases/04-rnaseq-workflow.md) | Paper for GEO GSE245268 | Processed matrices downloaded (52 MB). Raw reads (about 1.2 TB) not downloaded: a subset must be chosen first; no analysis yet |
+| 5 | [Spatial transcriptomics](cases/05-spatial-transcriptomics.md) | 10x Visium breast cancer dataset; Wu et al., Nature Genetics, 2021 as a Tier 3 source | Blocked: the 10x download page refuses automated access, so nothing downloaded |
+| 6 | [CRISPR dependencies](cases/06-crispr-dependencies.md) | Meyers et al., Nature Genetics, 2017 | Core subset of DepMap 22Q2 downloaded and verified (0.75 GB). Claims not chosen yet; no analysis yet |
+| 7 | [Variant benchmarking](cases/07-variant-benchmarking.md) | Wagner et al., Cell Genomics, 2022 | Benchmark, reference and stratification files downloaded (2.3 GB). The paper's call-set file and the comparison tools are still missing |
+| 8 | [Breast cancer survival](cases/08-breast-cancer-survival.md) | Pereira et al., Nature Communications, 2016 (METABRIC) | METABRIC and open TCGA-BRCA clinical data downloaded (0.5 GB). Endpoint and claims not chosen yet; no analysis yet |
+| 9 | [Method-details assistant](cases/09-method-details-assistant.md) | Not a paper reproduction; evaluated on the logs from cases 1 to 8 | Not started: needs at least three finished cases from 1 to 8, and none is finished |
 | 10 | [Daphnia RNA-seq (D-HEART paper)](cases/10-liao2026-dhear-rnaseq.md) | Liao et al., Environ. Sci. Technol., 2026 (RNA-seq part only; PRJNA1304005) | Exploratory Tier 1 pass done; report is a draft with sections to fill |
 
 Planned order: 4, 7, 2, 8, then 3, 6, 1, 5, and 9 last.
